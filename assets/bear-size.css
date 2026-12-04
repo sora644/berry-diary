@@ -1,0 +1,26 @@
+.hero-bear img {
+  scale: 1.16;
+}
+
+@media (max-width: 520px) {
+  .hero-bear img {
+    scale: 1.10;
+  }
+}
+
+@media (max-width: 745px) {
+  .hero-copy {
+    max-width: 52%;
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-copy {
+    max-width: 58%;
+  }
+
+  .hero h1 {
+    font-size: clamp(20px, 6vw, 27px);
+  }
+}
